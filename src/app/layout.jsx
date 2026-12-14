@@ -1,13 +1,12 @@
-import type { Metadata } from "next";
 import "./globals.css";
 import Header from "@/components/Header";
 
-export const metadata: Metadata = {
+export const metadata = {
   title: "One Piece Wiki",
   description: "Piratas de la Grand Line en una sola wiki.",
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({ children }) {
   return (
     <html lang="es">
       <head>
