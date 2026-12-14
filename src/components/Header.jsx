@@ -3,7 +3,7 @@ import ThemeButton from "./ThemeButton";
 
 export default function Header() {
   return (
-    <header className="sticky top-0 border-b-2 bg-papel dark:bg-noche">
+    <header className="sticky top-0 z-10 border-b-2 bg-papel dark:bg-noche">
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-2 px-4 py-3 md:flex-row md:justify-between">
         <Link href="/" className="font-pirata text-3xl">
           One Piece Wiki
