@@ -8,6 +8,7 @@ const iniciales = [
 globalThis.__personajes ??= [...iniciales];
 const personajes = globalThis.__personajes;
 
+
 export function slugify(texto) {
   return texto
     .toLowerCase()
