@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mision_6_Alvaro_Herrero_Bayon
 
-## Getting Started
+Misión M6 · Boss Final: Next.JS — Web Development I.
 
-First, run the development server:
+## Cómo probarlo
+Abre en el buscador http://localhost:3000/. Es Log Pose, la 
+wiki de One Piece de la mision pasada a Next.js con App Router. 
+En personajes están los carteles de Se busca y un formulario 
+para publicar uno nuevo, cada pirata tiene su ficha en 
+persoanje/[slug]. Si no existe, sale un 404 propio.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Uso de IA
+Usé Claude como ayuda a la hora de hacer parte del codigo.
+Ejemplo 1: "Como puedo hacer el formulario para crear los 
+carteles de se busca?".
+Ejemplo 2: "Que cambios tendria que hacer si quisiera usar 
+este proyecto (introducir mision 5) para hacer esta mision?"
+Ejemplo 3: "Me esta dando este error (introducir error en 
+concreto) por que es?"
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Autopsia
+1. El corrector me sugería que las páginas hicieran fetch a mi API desde 
+el servidor. No lo hice porque un Server Component ya está en el servidor 
+y pedirse los datos a sí mismo es un viaje para nada. La API la usa el 
+formulario, que está en el navegador.
+2. La IA me recomendaba que usara TypeScript y de hecho el proyecto fue 
+empezado en ello pero dado que no tengo mucha idea de ello decidi migrarlo 
+a javascript.
